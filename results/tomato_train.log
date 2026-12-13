@@ -1,0 +1,147 @@
+2026-12-13 09:27:08,603 INFO TensorFlow 2.20.0, devices: [PhysicalDevice(name='/physical_device:CPU:0', device_type='CPU')], args: {'force': False, 'cnn_epochs': 40, 'stage1_epochs': 8, 'stage2_epochs': 5, 'unfreeze': 30}
+2026-12-13 09:27:08,607 INFO Split sizes: train=14523 val=1816 test=1821
+2026-12-13 09:27:10,455 INFO === Original CNN (pre-trained weights): test acc=0.8671 macro-F1=0.8704 params=1180170 infer=2.6 ms/img (bs1) 0.61 ms/img (bs32)
+2026-12-13 09:27:10,455 INFO Per-class report for Original CNN (pre-trained weights):
+                                               precision    recall  f1-score   support
+
+                      Tomato___Bacterial_spot     0.8047    0.9671    0.8785       213
+                        Tomato___Early_blight     0.9091    0.7000    0.7910       100
+                         Tomato___Late_blight     0.7650    0.8691    0.8137       191
+                           Tomato___Leaf_Mold     0.9286    0.8125    0.8667        96
+                  Tomato___Septoria_leaf_spot     0.9673    0.8315    0.8943       178
+Tomato___Spider_mites Two-spotted_spider_mite     0.6992    0.9821    0.8168       168
+                         Tomato___Target_Spot     0.8562    0.9291    0.8912       141
+       Tomato___Tomato_Yellow_Leaf_Curl_Virus     1.0000    0.7836    0.8787       536
+                 Tomato___Tomato_mosaic_virus     1.0000    0.9211    0.9589        38
+                             Tomato___healthy     0.8421    1.0000    0.9143       160
+
+                                     accuracy                         0.8671      1821
+                                    macro avg     0.8772    0.8796    0.8704      1821
+                                 weighted avg     0.8878    0.8671    0.8680      1821
+
+2026-12-13 09:28:01,373 INFO [original_cnn_retrained] epoch 1 (51s) accuracy=0.4180 loss=1.6549 val_accuracy=0.5055 val_loss=1.3473
+2026-12-13 09:28:52,262 INFO [original_cnn_retrained] epoch 2 (51s) accuracy=0.5636 loss=1.2578 val_accuracy=0.5843 val_loss=1.1486
+2026-12-13 09:29:43,635 INFO [original_cnn_retrained] epoch 3 (51s) accuracy=0.6584 loss=0.9912 val_accuracy=0.6982 val_loss=0.8549
+2026-12-13 09:30:33,873 INFO [original_cnn_retrained] epoch 4 (50s) accuracy=0.7304 loss=0.7924 val_accuracy=0.7797 val_loss=0.6025
+2026-12-13 09:31:26,068 INFO [original_cnn_retrained] epoch 5 (52s) accuracy=0.7545 loss=0.7299 val_accuracy=0.7858 val_loss=0.5740
+2026-12-13 09:32:20,722 INFO [original_cnn_retrained] epoch 6 (55s) accuracy=0.7892 loss=0.6257 val_accuracy=0.7406 val_loss=0.7690
+2026-12-13 09:33:16,051 INFO [original_cnn_retrained] epoch 7 (55s) accuracy=0.7980 loss=0.5836 val_accuracy=0.7974 val_loss=0.5649
+2026-12-13 09:34:12,085 INFO [original_cnn_retrained] epoch 8 (56s) accuracy=0.8216 loss=0.5245 val_accuracy=0.7885 val_loss=0.6512
+2026-12-13 09:35:07,103 INFO [original_cnn_retrained] epoch 9 (55s) accuracy=0.8256 loss=0.5007 val_accuracy=0.8673 val_loss=0.3662
+2026-12-13 09:36:01,731 INFO [original_cnn_retrained] epoch 10 (55s) accuracy=0.8431 loss=0.4510 val_accuracy=0.8833 val_loss=0.3319
+2026-12-13 09:36:55,878 INFO [original_cnn_retrained] epoch 11 (54s) accuracy=0.8502 loss=0.4330 val_accuracy=0.8959 val_loss=0.2941
+2026-12-13 09:37:49,649 INFO [original_cnn_retrained] epoch 12 (54s) accuracy=0.8543 loss=0.4201 val_accuracy=0.8695 val_loss=0.3367
+2026-12-13 09:38:42,794 INFO [original_cnn_retrained] epoch 13 (53s) accuracy=0.8605 loss=0.3990 val_accuracy=0.8618 val_loss=0.4016
+2026-12-13 09:39:37,820 INFO [original_cnn_retrained] epoch 14 (55s) accuracy=0.8693 loss=0.3760 val_accuracy=0.8574 val_loss=0.4537
+2026-12-13 09:40:31,086 INFO [original_cnn_retrained] epoch 15 (53s) accuracy=0.8812 loss=0.3536 val_accuracy=0.8491 val_loss=0.4133
+2026-12-13 09:41:22,992 INFO [original_cnn_retrained] epoch 16 (52s) accuracy=0.8808 loss=0.3661 val_accuracy=0.8998 val_loss=0.2693
+2026-12-13 09:42:10,721 INFO [original_cnn_retrained] epoch 17 (48s) accuracy=0.8876 loss=0.3374 val_accuracy=0.8177 val_loss=0.5404
+2026-12-13 09:43:03,263 INFO [original_cnn_retrained] epoch 18 (53s) accuracy=0.8955 loss=0.3069 val_accuracy=0.9207 val_loss=0.2160
+2026-12-13 09:43:52,045 INFO [original_cnn_retrained] epoch 19 (49s) accuracy=0.8931 loss=0.3160 val_accuracy=0.8563 val_loss=0.4313
+2026-12-13 09:44:46,349 INFO [original_cnn_retrained] epoch 20 (54s) accuracy=0.8990 loss=0.2930 val_accuracy=0.8695 val_loss=0.4380
+2026-12-13 09:45:35,810 INFO [original_cnn_retrained] epoch 21 (49s) accuracy=0.9063 loss=0.2809 val_accuracy=0.8546 val_loss=0.4321
+2026-12-13 09:46:05,675 INFO [original_cnn_retrained] epoch 22 (30s) accuracy=0.9101 loss=0.2702 val_accuracy=0.8816 val_loss=0.3414
+2026-12-13 09:46:36,605 INFO [original_cnn_retrained] epoch 23 (31s) accuracy=0.9081 loss=0.2734 val_accuracy=0.9262 val_loss=0.2041
+2026-12-13 09:47:05,846 INFO [original_cnn_retrained] epoch 24 (29s) accuracy=0.9098 loss=0.2625 val_accuracy=0.9191 val_loss=0.2327
+2026-12-13 09:47:34,502 INFO [original_cnn_retrained] epoch 25 (29s) accuracy=0.9115 loss=0.2626 val_accuracy=0.8860 val_loss=0.3231
+2026-12-13 09:48:03,436 INFO [original_cnn_retrained] epoch 26 (29s) accuracy=0.9147 loss=0.2510 val_accuracy=0.8612 val_loss=0.4482
+2026-12-13 09:48:31,773 INFO [original_cnn_retrained] epoch 27 (28s) accuracy=0.9227 loss=0.2318 val_accuracy=0.9075 val_loss=0.3091
+2026-12-13 09:48:59,995 INFO [original_cnn_retrained] epoch 28 (28s) accuracy=0.9187 loss=0.2416 val_accuracy=0.8976 val_loss=0.3095
+2026-12-13 09:49:28,267 INFO [original_cnn_retrained] epoch 29 (28s) accuracy=0.9278 loss=0.2189 val_accuracy=0.9367 val_loss=0.1699
+2026-12-13 09:49:56,065 INFO [original_cnn_retrained] epoch 30 (28s) accuracy=0.9254 loss=0.2285 val_accuracy=0.9130 val_loss=0.2396
+2026-12-13 09:50:24,131 INFO [original_cnn_retrained] epoch 31 (28s) accuracy=0.9251 loss=0.2293 val_accuracy=0.8904 val_loss=0.3655
+2026-12-13 09:50:53,669 INFO [original_cnn_retrained] epoch 32 (30s) accuracy=0.9294 loss=0.2123 val_accuracy=0.8596 val_loss=0.4833
+2026-12-13 09:51:23,036 INFO [original_cnn_retrained] epoch 33 (29s) accuracy=0.9297 loss=0.2123 val_accuracy=0.9328 val_loss=0.1886
+2026-12-13 09:51:51,327 INFO [original_cnn_retrained] epoch 34 (28s) accuracy=0.9331 loss=0.2072 val_accuracy=0.8970 val_loss=0.2992
+2026-12-13 09:52:19,227 INFO [original_cnn_retrained] epoch 35 (28s) accuracy=0.9315 loss=0.2111 val_accuracy=0.9036 val_loss=0.3140
+2026-12-13 09:52:20,368 INFO === Original CNN (retrained, our split): test acc=0.9495 macro-F1=0.9406 params=1180170 infer=1.1 ms/img (bs1) 0.43 ms/img (bs32)
+2026-12-13 09:52:20,368 INFO Per-class report for Original CNN (retrained, our split):
+                                               precision    recall  f1-score   support
+
+                      Tomato___Bacterial_spot     0.9234    0.9624    0.9425       213
+                        Tomato___Early_blight     0.9651    0.8300    0.8925       100
+                         Tomato___Late_blight     0.8726    0.9686    0.9181       191
+                           Tomato___Leaf_Mold     0.9775    0.9062    0.9405        96
+                  Tomato___Septoria_leaf_spot     0.9755    0.8933    0.9326       178
+Tomato___Spider_mites Two-spotted_spider_mite     0.9360    0.9583    0.9471       168
+                         Tomato___Target_Spot     0.9333    0.8936    0.9130       141
+       Tomato___Tomato_Yellow_Leaf_Curl_Virus     0.9887    0.9832    0.9860       536
+                 Tomato___Tomato_mosaic_virus     1.0000    0.9474    0.9730        38
+                             Tomato___healthy     0.9249    1.0000    0.9610       160
+
+                                     accuracy                         0.9495      1821
+                                    macro avg     0.9497    0.9343    0.9406      1821
+                                 weighted avg     0.9512    0.9495    0.9493      1821
+
+2026-12-13 09:52:21,409 INFO Reload check original_cnn_retrained.keras: acc=0.9495 (expected 0.9495) -> OK
+2026-12-13 09:52:21,621 INFO mobilenetv2: 160 top-level layers, Grad-CAM layer 'out_relu' found, output (None, 7, 7, 1280)
+2026-12-13 09:52:55,785 INFO [mobilenetv2 stage1] epoch 1 (34s) accuracy=0.7176 loss=0.8571 val_accuracy=0.8304 val_loss=0.5552
+2026-12-13 09:53:29,084 INFO [mobilenetv2 stage1] epoch 2 (33s) accuracy=0.8381 loss=0.4924 val_accuracy=0.8607 val_loss=0.4587
+2026-12-13 09:54:02,919 INFO [mobilenetv2 stage1] epoch 3 (34s) accuracy=0.8568 loss=0.4232 val_accuracy=0.8656 val_loss=0.4125
+2026-12-13 09:54:37,840 INFO [mobilenetv2 stage1] epoch 4 (35s) accuracy=0.8699 loss=0.3857 val_accuracy=0.8822 val_loss=0.3813
+2026-12-13 09:55:12,543 INFO [mobilenetv2 stage1] epoch 5 (35s) accuracy=0.8714 loss=0.3807 val_accuracy=0.8811 val_loss=0.3650
+2026-12-13 09:55:49,216 INFO [mobilenetv2 stage1] epoch 6 (37s) accuracy=0.8754 loss=0.3680 val_accuracy=0.8921 val_loss=0.3437
+2026-12-13 09:56:24,816 INFO [mobilenetv2 stage1] epoch 7 (36s) accuracy=0.8807 loss=0.3563 val_accuracy=0.8943 val_loss=0.3405
+2026-12-13 09:57:00,194 INFO [mobilenetv2 stage1] epoch 8 (35s) accuracy=0.8784 loss=0.3502 val_accuracy=0.8888 val_loss=0.3460
+2026-12-13 09:57:00,206 INFO mobilenetv2 stage2: unfroze 10 weighted non-BN layers of top 30: ['block_14_expand', 'block_14_depthwise', 'block_14_project', 'block_15_expand', 'block_15_depthwise', 'block_15_project', 'block_16_expand', 'block_16_depthwise', 'block_16_project', 'Conv_1']
+2026-12-13 09:57:44,819 INFO [mobilenetv2 stage2] epoch 9 (45s) accuracy=0.8977 loss=0.3041 val_accuracy=0.9191 val_loss=0.2645
+2026-12-13 09:58:26,651 INFO [mobilenetv2 stage2] epoch 10 (42s) accuracy=0.9129 loss=0.2526 val_accuracy=0.9240 val_loss=0.2457
+2026-12-13 09:59:10,028 INFO [mobilenetv2 stage2] epoch 11 (43s) accuracy=0.9204 loss=0.2332 val_accuracy=0.9328 val_loss=0.2186
+2026-12-13 09:59:53,341 INFO [mobilenetv2 stage2] epoch 12 (43s) accuracy=0.9312 loss=0.2020 val_accuracy=0.9317 val_loss=0.2167
+2026-12-13 10:00:36,020 INFO [mobilenetv2 stage2] epoch 13 (43s) accuracy=0.9354 loss=0.1840 val_accuracy=0.9367 val_loss=0.2044
+2026-12-13 10:00:41,240 INFO === MobileNetV2 (ImageNet, fine-tuned): test acc=0.9418 macro-F1=0.9294 params=2270794 infer=7.7 ms/img (bs1) 1.90 ms/img (bs32)
+2026-12-13 10:00:41,240 INFO Per-class report for MobileNetV2 (ImageNet, fine-tuned):
+                                               precision    recall  f1-score   support
+
+                      Tomato___Bacterial_spot     0.9577    0.9577    0.9577       213
+                        Tomato___Early_blight     0.9737    0.7400    0.8409       100
+                         Tomato___Late_blight     0.9095    0.9476    0.9282       191
+                           Tomato___Leaf_Mold     0.9381    0.9479    0.9430        96
+                  Tomato___Septoria_leaf_spot     0.8978    0.9382    0.9176       178
+Tomato___Spider_mites Two-spotted_spider_mite     0.9603    0.8631    0.9091       168
+                         Tomato___Target_Spot     0.8129    0.8936    0.8514       141
+       Tomato___Tomato_Yellow_Leaf_Curl_Virus     0.9851    0.9888    0.9870       536
+                 Tomato___Tomato_mosaic_virus     1.0000    0.9737    0.9867        38
+                             Tomato___healthy     0.9467    1.0000    0.9726       160
+
+                                     accuracy                         0.9418      1821
+                                    macro avg     0.9382    0.9251    0.9294      1821
+                                 weighted avg     0.9437    0.9418    0.9413      1821
+
+2026-12-13 10:00:45,187 INFO Reload check mobilenetv2.keras: acc=0.9418 (expected 0.9418) -> OK
+2026-12-13 10:00:45,479 INFO efficientnetb0: 243 top-level layers, Grad-CAM layer 'top_activation' found, output (None, 7, 7, 1280)
+2026-12-13 10:01:42,176 INFO [efficientnetb0 stage1] epoch 1 (57s) accuracy=0.7438 loss=0.8698 val_accuracy=0.8458 val_loss=0.5521
+2026-12-13 10:02:37,176 INFO [efficientnetb0 stage1] epoch 2 (55s) accuracy=0.8615 loss=0.4629 val_accuracy=0.8800 val_loss=0.4220
+2026-12-13 10:03:32,888 INFO [efficientnetb0 stage1] epoch 3 (56s) accuracy=0.8927 loss=0.3674 val_accuracy=0.8976 val_loss=0.3400
+2026-12-13 10:04:29,624 INFO [efficientnetb0 stage1] epoch 4 (57s) accuracy=0.9019 loss=0.3227 val_accuracy=0.9080 val_loss=0.3067
+2026-12-13 10:05:27,423 INFO [efficientnetb0 stage1] epoch 5 (58s) accuracy=0.9112 loss=0.2943 val_accuracy=0.9163 val_loss=0.2747
+2026-12-13 10:06:22,755 INFO [efficientnetb0 stage1] epoch 6 (55s) accuracy=0.9139 loss=0.2713 val_accuracy=0.9196 val_loss=0.2584
+2026-12-13 10:07:18,636 INFO [efficientnetb0 stage1] epoch 7 (56s) accuracy=0.9184 loss=0.2572 val_accuracy=0.9246 val_loss=0.2398
+2026-12-13 10:08:15,198 INFO [efficientnetb0 stage1] epoch 8 (57s) accuracy=0.9199 loss=0.2519 val_accuracy=0.9257 val_loss=0.2371
+2026-12-13 10:08:15,212 INFO efficientnetb0 stage2: unfroze 10 weighted non-BN layers of top 30: ['block6d_dwconv', 'block6d_se_reduce', 'block6d_se_expand', 'block6d_project_conv', 'block7a_expand_conv', 'block7a_dwconv', 'block7a_se_reduce', 'block7a_se_expand', 'block7a_project_conv', 'top_conv']
+2026-12-13 10:09:22,701 INFO [efficientnetb0 stage2] epoch 9 (67s) accuracy=0.9284 loss=0.2167 val_accuracy=0.9367 val_loss=0.1842
+2026-12-13 10:10:25,809 INFO [efficientnetb0 stage2] epoch 10 (63s) accuracy=0.9358 loss=0.1911 val_accuracy=0.9405 val_loss=0.1702
+2026-12-13 10:11:29,154 INFO [efficientnetb0 stage2] epoch 11 (63s) accuracy=0.9413 loss=0.1751 val_accuracy=0.9466 val_loss=0.1581
+2026-12-13 10:12:32,715 INFO [efficientnetb0 stage2] epoch 12 (64s) accuracy=0.9446 loss=0.1654 val_accuracy=0.9471 val_loss=0.1627
+2026-12-13 10:13:37,571 INFO [efficientnetb0 stage2] epoch 13 (65s) accuracy=0.9486 loss=0.1528 val_accuracy=0.9515 val_loss=0.1496
+2026-12-13 10:13:46,084 INFO === EfficientNetB0 (ImageNet, fine-tuned): test acc=0.9594 macro-F1=0.9494 params=4062381 infer=11.8 ms/img (bs1) 3.03 ms/img (bs32)
+2026-12-13 10:13:46,085 INFO Per-class report for EfficientNetB0 (ImageNet, fine-tuned):
+                                               precision    recall  f1-score   support
+
+                      Tomato___Bacterial_spot     0.9764    0.9718    0.9741       213
+                        Tomato___Early_blight     0.9412    0.8000    0.8649       100
+                         Tomato___Late_blight     0.9683    0.9581    0.9632       191
+                           Tomato___Leaf_Mold     0.9792    0.9792    0.9792        96
+                  Tomato___Septoria_leaf_spot     0.9718    0.9663    0.9690       178
+Tomato___Spider_mites Two-spotted_spider_mite     0.9671    0.8750    0.9187       168
+                         Tomato___Target_Spot     0.7709    0.9787    0.8625       141
+       Tomato___Tomato_Yellow_Leaf_Curl_Virus     0.9963    0.9925    0.9944       536
+                 Tomato___Tomato_mosaic_virus     1.0000    0.9737    0.9867        38
+                             Tomato___healthy     0.9812    0.9812    0.9812       160
+
+                                     accuracy                         0.9594      1821
+                                    macro avg     0.9552    0.9477    0.9494      1821
+                                 weighted avg     0.9633    0.9594    0.9598      1821
+
+2026-12-13 10:13:52,473 INFO Reload check efficientnetb0.keras: acc=0.9594 (expected 0.9594) -> OK
+2026-12-13 10:13:52,474 INFO Done. Results in /Users/gupmadha/.t3-amazon/scratch/2026-12-13-cold-email-template-to-get-bee56058/Leaf-Disease-CNN/results

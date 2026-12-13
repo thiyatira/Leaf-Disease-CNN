@@ -1,0 +1,225 @@
+{
+  "split": "splits/potato.json",
+  "seed": 42,
+  "classes": [
+    "Potato___Early_blight",
+    "Potato___Late_blight",
+    "Potato___healthy"
+  ],
+  "n_test": 216,
+  "models": [
+    {
+      "key": "original_pretrained",
+      "name": "Original CNN (pre-trained weights)",
+      "image_size": 256,
+      "test_accuracy": 0.9444444444444444,
+      "macro_f1": 0.900626564173618,
+      "per_class": {
+        "Early_blight": {
+          "precision": 0.970873786407767,
+          "recall": 1.0,
+          "f1-score": 0.9852216748768473,
+          "support": 100.0
+        },
+        "Late_blight": {
+          "precision": 1.0,
+          "recall": 0.88,
+          "f1-score": 0.9361702127659575,
+          "support": 100.0
+        },
+        "healthy": {
+          "precision": 0.64,
+          "recall": 1.0,
+          "f1-score": 0.7804878048780488,
+          "support": 16.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          100,
+          0,
+          0
+        ],
+        [
+          3,
+          88,
+          9
+        ],
+        [
+          0,
+          0,
+          16
+        ]
+      ],
+      "params": 183747,
+      "inference_ms_per_image_cpu_batch1": 6.368487500003539,
+      "train_time_s": null,
+      "epochs_run": null,
+      "note": "Trained by the original notebook on its own batch-level split of the same PlantVillage potato images; its training data very likely overlaps our test split, so this number may be optimistic (not a clean held-out estimate)."
+    },
+    {
+      "key": "original_cnn_retrained",
+      "name": "Original CNN (retrained, our split)",
+      "image_size": 256,
+      "test_accuracy": 0.9861111111111112,
+      "macro_f1": 0.9724831662458229,
+      "per_class": {
+        "Early_blight": {
+          "precision": 0.9900990099009901,
+          "recall": 1.0,
+          "f1-score": 0.9950248756218906,
+          "support": 100.0
+        },
+        "Late_blight": {
+          "precision": 0.98989898989899,
+          "recall": 0.98,
+          "f1-score": 0.9849246231155779,
+          "support": 100.0
+        },
+        "healthy": {
+          "precision": 0.9375,
+          "recall": 0.9375,
+          "f1-score": 0.9375,
+          "support": 16.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          100,
+          0,
+          0
+        ],
+        [
+          1,
+          98,
+          1
+        ],
+        [
+          0,
+          1,
+          15
+        ]
+      ],
+      "params": 183747,
+      "inference_ms_per_image_cpu_batch1": 13.65716499989503,
+      "train_time_s": 825.7235779762268,
+      "epochs_run": 42,
+      "note": null,
+      "reload_check": {
+        "path": "models/potato/original_cnn_retrained.keras",
+        "reloaded_test_accuracy": 0.9861111111111112,
+        "match": true
+      }
+    },
+    {
+      "key": "mobilenetv2",
+      "name": "MobileNetV2 (ImageNet, fine-tuned)",
+      "image_size": 224,
+      "test_accuracy": 0.9861111111111112,
+      "macro_f1": 0.9663524292965917,
+      "per_class": {
+        "Early_blight": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 100.0
+        },
+        "Late_blight": {
+          "precision": 1.0,
+          "recall": 0.97,
+          "f1-score": 0.9847715736040609,
+          "support": 100.0
+        },
+        "healthy": {
+          "precision": 0.8421052631578947,
+          "recall": 1.0,
+          "f1-score": 0.9142857142857143,
+          "support": 16.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          100,
+          0,
+          0
+        ],
+        [
+          0,
+          97,
+          3
+        ],
+        [
+          0,
+          0,
+          16
+        ]
+      ],
+      "params": 2261827,
+      "inference_ms_per_image_cpu_batch1": 67.35047415990266,
+      "train_time_s": 162.93969583511353,
+      "epochs_run": "10 frozen + 8 fine-tune",
+      "note": null,
+      "gradcam_layer": "out_relu",
+      "reload_check": {
+        "path": "models/potato/mobilenetv2.keras",
+        "reloaded_test_accuracy": 0.9861111111111112,
+        "match": true
+      }
+    },
+    {
+      "key": "efficientnetb0",
+      "name": "EfficientNetB0 (ImageNet, fine-tuned)",
+      "image_size": 224,
+      "test_accuracy": 0.9907407407407407,
+      "macro_f1": 0.9770251534957417,
+      "per_class": {
+        "Early_blight": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 100.0
+        },
+        "Late_blight": {
+          "precision": 1.0,
+          "recall": 0.98,
+          "f1-score": 0.98989898989899,
+          "support": 100.0
+        },
+        "healthy": {
+          "precision": 0.8888888888888888,
+          "recall": 1.0,
+          "f1-score": 0.9411764705882353,
+          "support": 16.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          100,
+          0,
+          0
+        ],
+        [
+          0,
+          98,
+          2
+        ],
+        [
+          0,
+          0,
+          16
+        ]
+      ],
+      "params": 4053414,
+      "inference_ms_per_image_cpu_batch1": 120.40354081997066,
+      "train_time_s": 241.17927479743958,
+      "epochs_run": "10 frozen + 8 fine-tune",
+      "note": null,
+      "gradcam_layer": "top_activation",
+      "reload_check": {
+        "path": "models/potato/efficientnetb0.keras",
+        "reloaded_test_accuracy": 0.9907407407407407,
+        "match": true
+      }
+    }
+  ]
+}

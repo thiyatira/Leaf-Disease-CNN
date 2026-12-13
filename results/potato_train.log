@@ -1,0 +1,177 @@
+[09:24:45] TF 2.20.0; train/val/test = 1721/215/216
+[09:24:45] ### 1. Original CNN with the notebook's pre-trained weights
+[09:24:46] == Original CNN (pre-trained weights): test acc 0.9444, macro F1 0.9006, 6.4 ms/img
+[09:24:46] 
+              precision    recall  f1-score   support
+
+Early_blight     0.9709    1.0000    0.9852       100
+ Late_blight     1.0000    0.8800    0.9362       100
+     healthy     0.6400    1.0000    0.7805        16
+
+    accuracy                         0.9444       216
+   macro avg     0.8703    0.9600    0.9006       216
+weighted avg     0.9598    0.9444    0.9473       216
+
+[09:24:46] ### 2. Original CNN architecture retrained from scratch on our split
+/Users/gupmadha/.t3-amazon/scratch/2026-12-13-cold-email-template-to-get-bee56058/venv/lib/python3.12/site-packages/keras/src/trainers/epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+[09:25:00] orig_cnn epoch 1: accuracy=0.5148, loss=0.8937, val_accuracy=0.5767, val_loss=0.8031
+[09:25:12] orig_cnn epoch 2: accuracy=0.6519, loss=0.7459, val_accuracy=0.6791, val_loss=0.6420
+[09:25:24] orig_cnn epoch 3: accuracy=0.7873, loss=0.5304, val_accuracy=0.8558, val_loss=0.3600
+[09:25:37] orig_cnn epoch 4: accuracy=0.8361, loss=0.4116, val_accuracy=0.8977, val_loss=0.3621
+[09:25:52] orig_cnn epoch 5: accuracy=0.8698, loss=0.3049, val_accuracy=0.8744, val_loss=0.2890
+[09:26:05] orig_cnn epoch 6: accuracy=0.9082, loss=0.2602, val_accuracy=0.8930, val_loss=0.2288
+[09:26:21] orig_cnn epoch 7: accuracy=0.9448, loss=0.1661, val_accuracy=0.8000, val_loss=0.4331
+[09:26:36] orig_cnn epoch 8: accuracy=0.9506, loss=0.1353, val_accuracy=0.8000, val_loss=0.4971
+[09:26:48] orig_cnn epoch 9: accuracy=0.9396, loss=0.1556, val_accuracy=0.9581, val_loss=0.1362
+[09:27:01] orig_cnn epoch 10: accuracy=0.9605, loss=0.1089, val_accuracy=0.8419, val_loss=0.4974
+[09:27:16] orig_cnn epoch 11: accuracy=0.9535, loss=0.1271, val_accuracy=0.9256, val_loss=0.1852
+[09:27:36] orig_cnn epoch 12: accuracy=0.9605, loss=0.1112, val_accuracy=0.8744, val_loss=0.3274
+[09:27:56] orig_cnn epoch 13: accuracy=0.9669, loss=0.0935, val_accuracy=0.9442, val_loss=0.1415
+[09:28:17] orig_cnn epoch 14: accuracy=0.9808, loss=0.0581, val_accuracy=0.9535, val_loss=0.0721
+[09:28:37] orig_cnn epoch 15: accuracy=0.9686, loss=0.0831, val_accuracy=0.9674, val_loss=0.0853
+[09:29:00] orig_cnn epoch 16: accuracy=0.9465, loss=0.1437, val_accuracy=0.9070, val_loss=0.2559
+[09:29:21] orig_cnn epoch 17: accuracy=0.9628, loss=0.1040, val_accuracy=0.9767, val_loss=0.0565
+[09:29:41] orig_cnn epoch 18: accuracy=0.9756, loss=0.0673, val_accuracy=0.8419, val_loss=0.5217
+[09:30:02] orig_cnn epoch 19: accuracy=0.9831, loss=0.0505, val_accuracy=0.9581, val_loss=0.0828
+[09:30:23] orig_cnn epoch 20: accuracy=0.9756, loss=0.0660, val_accuracy=0.9442, val_loss=0.1864
+[09:30:44] orig_cnn epoch 21: accuracy=0.9727, loss=0.0762, val_accuracy=0.8837, val_loss=0.3733
+[09:31:05] orig_cnn epoch 22: accuracy=0.9797, loss=0.0519, val_accuracy=0.9674, val_loss=0.0768
+[09:31:27] orig_cnn epoch 23: accuracy=0.9797, loss=0.0505, val_accuracy=0.9488, val_loss=0.2137
+[09:31:49] orig_cnn epoch 24: accuracy=0.9669, loss=0.0860, val_accuracy=0.9721, val_loss=0.0467
+[09:32:11] orig_cnn epoch 25: accuracy=0.9797, loss=0.0529, val_accuracy=0.9488, val_loss=0.1357
+[09:32:34] orig_cnn epoch 26: accuracy=0.9773, loss=0.0676, val_accuracy=0.9488, val_loss=0.1074
+[09:32:57] orig_cnn epoch 27: accuracy=0.9826, loss=0.0450, val_accuracy=0.9116, val_loss=0.2257
+[09:33:20] orig_cnn epoch 28: accuracy=0.9808, loss=0.0612, val_accuracy=0.9767, val_loss=0.0721
+[09:33:42] orig_cnn epoch 29: accuracy=0.9773, loss=0.0554, val_accuracy=0.8837, val_loss=0.3672
+[09:34:06] orig_cnn epoch 30: accuracy=0.9802, loss=0.0532, val_accuracy=0.9535, val_loss=0.1286
+[09:34:29] orig_cnn epoch 31: accuracy=0.9826, loss=0.0471, val_accuracy=0.9907, val_loss=0.0264
+[09:34:51] orig_cnn epoch 32: accuracy=0.9884, loss=0.0282, val_accuracy=0.9767, val_loss=0.0793
+[09:35:14] orig_cnn epoch 33: accuracy=0.9924, loss=0.0227, val_accuracy=0.9674, val_loss=0.0833
+[09:35:35] orig_cnn epoch 34: accuracy=0.9709, loss=0.0732, val_accuracy=1.0000, val_loss=0.0146
+[09:35:57] orig_cnn epoch 35: accuracy=0.9861, loss=0.0358, val_accuracy=0.9349, val_loss=0.2232
+[09:36:20] orig_cnn epoch 36: accuracy=0.9779, loss=0.0579, val_accuracy=0.9907, val_loss=0.0239
+[09:36:42] orig_cnn epoch 37: accuracy=0.9587, loss=0.1232, val_accuracy=0.9814, val_loss=0.0516
+[09:37:04] orig_cnn epoch 38: accuracy=0.9872, loss=0.0482, val_accuracy=0.9907, val_loss=0.0201
+[09:37:26] orig_cnn epoch 39: accuracy=0.9814, loss=0.0539, val_accuracy=0.9442, val_loss=0.1557
+[09:37:47] orig_cnn epoch 40: accuracy=0.9878, loss=0.0350, val_accuracy=0.9860, val_loss=0.0433
+[09:38:10] orig_cnn epoch 41: accuracy=0.9837, loss=0.0465, val_accuracy=0.9721, val_loss=0.0891
+[09:38:32] orig_cnn epoch 42: accuracy=0.9878, loss=0.0351, val_accuracy=0.9860, val_loss=0.0215
+[09:38:34] == Original CNN (retrained, our split): test acc 0.9861, macro F1 0.9725, 13.7 ms/img
+[09:38:34] 
+              precision    recall  f1-score   support
+
+Early_blight     0.9901    1.0000    0.9950       100
+ Late_blight     0.9899    0.9800    0.9849       100
+     healthy     0.9375    0.9375    0.9375        16
+
+    accuracy                         0.9861       216
+   macro avg     0.9725    0.9725    0.9725       216
+weighted avg     0.9861    0.9861    0.9861       216
+
+[09:38:34] reload original_cnn_retrained.keras: acc 0.9861 (orig 0.9861) -> OK
+[09:38:34] preprocess check: mobilenet max|diff|=1.19e-07, efficientnet identity max|diff|=0.00e+00
+[09:38:34] ### 3. Transfer learning: mobilenetv2
+[09:38:35] mobilenetv2: 160 top-level layers, Grad-CAM layer 'out_relu' found
+[09:38:35] stage 1 trainable params: 3843
+/Users/gupmadha/.t3-amazon/scratch/2026-12-13-cold-email-template-to-get-bee56058/venv/lib/python3.12/site-packages/keras/src/trainers/epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+[09:38:45] mobilenetv2 s1 epoch 1: accuracy=0.8106, loss=0.4680, val_accuracy=0.9349, val_loss=0.2289
+[09:38:54] mobilenetv2 s1 epoch 2: accuracy=0.9407, loss=0.1790, val_accuracy=0.9488, val_loss=0.1527
+[09:39:02] mobilenetv2 s1 epoch 3: accuracy=0.9617, loss=0.1301, val_accuracy=0.9488, val_loss=0.1299
+[09:39:10] mobilenetv2 s1 epoch 4: accuracy=0.9634, loss=0.1070, val_accuracy=0.9581, val_loss=0.1145
+[09:39:18] mobilenetv2 s1 epoch 5: accuracy=0.9721, loss=0.0953, val_accuracy=0.9628, val_loss=0.1041
+[09:39:26] mobilenetv2 s1 epoch 6: accuracy=0.9762, loss=0.0853, val_accuracy=0.9628, val_loss=0.1072
+[09:39:34] mobilenetv2 s1 epoch 7: accuracy=0.9785, loss=0.0726, val_accuracy=0.9581, val_loss=0.0933
+[09:39:42] mobilenetv2 s1 epoch 8: accuracy=0.9773, loss=0.0748, val_accuracy=0.9628, val_loss=0.0900
+[09:39:51] mobilenetv2 s1 epoch 9: accuracy=0.9791, loss=0.0642, val_accuracy=0.9581, val_loss=0.0838
+[09:39:59] mobilenetv2 s1 epoch 10: accuracy=0.9779, loss=0.0602, val_accuracy=0.9628, val_loss=0.0810
+[09:39:59] stage 2 trainable params: 1514563
+[09:40:11] mobilenetv2 s2 epoch 1: accuracy=0.9802, loss=0.0564, val_accuracy=0.9674, val_loss=0.0785
+[09:40:20] mobilenetv2 s2 epoch 2: accuracy=0.9884, loss=0.0348, val_accuracy=0.9674, val_loss=0.0810
+[09:40:30] mobilenetv2 s2 epoch 3: accuracy=0.9890, loss=0.0357, val_accuracy=0.9674, val_loss=0.0688
+[09:40:40] mobilenetv2 s2 epoch 4: accuracy=0.9855, loss=0.0302, val_accuracy=0.9814, val_loss=0.0673
+[09:40:49] mobilenetv2 s2 epoch 5: accuracy=0.9924, loss=0.0247, val_accuracy=0.9767, val_loss=0.0634
+[09:40:59] mobilenetv2 s2 epoch 6: accuracy=0.9866, loss=0.0333, val_accuracy=0.9674, val_loss=0.0733
+[09:41:08] mobilenetv2 s2 epoch 7: accuracy=0.9878, loss=0.0321, val_accuracy=0.9860, val_loss=0.0572
+[09:41:18] mobilenetv2 s2 epoch 8: accuracy=0.9890, loss=0.0212, val_accuracy=0.9814, val_loss=0.0444
+[09:41:23] == MobileNetV2 (ImageNet, fine-tuned): test acc 0.9861, macro F1 0.9664, 67.4 ms/img
+[09:41:23] 
+              precision    recall  f1-score   support
+
+Early_blight     1.0000    1.0000    1.0000       100
+ Late_blight     1.0000    0.9700    0.9848       100
+     healthy     0.8421    1.0000    0.9143        16
+
+    accuracy                         0.9861       216
+   macro avg     0.9474    0.9900    0.9664       216
+weighted avg     0.9883    0.9861    0.9866       216
+
+[09:41:25] reload mobilenetv2.keras: acc 0.9861 (orig 0.9861) -> OK
+[09:41:25] ### 3. Transfer learning: efficientnetb0
+[09:41:25] efficientnetb0: 243 top-level layers, Grad-CAM layer 'top_activation' found
+[09:41:25] stage 1 trainable params: 3843
+/Users/gupmadha/.t3-amazon/scratch/2026-12-13-cold-email-template-to-get-bee56058/venv/lib/python3.12/site-packages/keras/src/trainers/epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+[09:41:42] efficientnetb0 s1 epoch 1: accuracy=0.8071, loss=0.5692, val_accuracy=0.9302, val_loss=0.2937
+[09:41:54] efficientnetb0 s1 epoch 2: accuracy=0.9390, loss=0.2376, val_accuracy=0.9535, val_loss=0.1822
+[09:42:06] efficientnetb0 s1 epoch 3: accuracy=0.9524, loss=0.1742, val_accuracy=0.9674, val_loss=0.1409
+[09:42:18] efficientnetb0 s1 epoch 4: accuracy=0.9704, loss=0.1271, val_accuracy=0.9721, val_loss=0.1198
+[09:42:30] efficientnetb0 s1 epoch 5: accuracy=0.9692, loss=0.1160, val_accuracy=0.9721, val_loss=0.1044
+[09:42:42] efficientnetb0 s1 epoch 6: accuracy=0.9739, loss=0.1069, val_accuracy=0.9721, val_loss=0.0949
+[09:42:54] efficientnetb0 s1 epoch 7: accuracy=0.9791, loss=0.0857, val_accuracy=0.9721, val_loss=0.0861
+[09:43:06] efficientnetb0 s1 epoch 8: accuracy=0.9727, loss=0.0862, val_accuracy=0.9721, val_loss=0.0795
+[09:43:18] efficientnetb0 s1 epoch 9: accuracy=0.9808, loss=0.0732, val_accuracy=0.9674, val_loss=0.0754
+[09:43:29] efficientnetb0 s1 epoch 10: accuracy=0.9820, loss=0.0741, val_accuracy=0.9721, val_loss=0.0737
+[09:43:29] stage 2 trainable params: 1487203
+[09:43:48] efficientnetb0 s2 epoch 1: accuracy=0.9791, loss=0.0704, val_accuracy=0.9721, val_loss=0.0590
+[09:44:03] efficientnetb0 s2 epoch 2: accuracy=0.9849, loss=0.0531, val_accuracy=0.9721, val_loss=0.0523
+[09:44:16] efficientnetb0 s2 epoch 3: accuracy=0.9901, loss=0.0413, val_accuracy=0.9721, val_loss=0.0488
+[09:44:30] efficientnetb0 s2 epoch 4: accuracy=0.9890, loss=0.0417, val_accuracy=0.9814, val_loss=0.0428
+[09:44:44] efficientnetb0 s2 epoch 5: accuracy=0.9872, loss=0.0411, val_accuracy=0.9767, val_loss=0.0446
+[09:45:00] efficientnetb0 s2 epoch 6: accuracy=0.9872, loss=0.0330, val_accuracy=0.9814, val_loss=0.0394
+[09:45:13] efficientnetb0 s2 epoch 7: accuracy=0.9866, loss=0.0346, val_accuracy=0.9767, val_loss=0.0394
+[09:45:27] efficientnetb0 s2 epoch 8: accuracy=0.9861, loss=0.0390, val_accuracy=0.9814, val_loss=0.0369
+[09:45:36] == EfficientNetB0 (ImageNet, fine-tuned): test acc 0.9907, macro F1 0.9770, 120.4 ms/img
+[09:45:36] 
+              precision    recall  f1-score   support
+
+Early_blight     1.0000    1.0000    1.0000       100
+ Late_blight     1.0000    0.9800    0.9899       100
+     healthy     0.8889    1.0000    0.9412        16
+
+    accuracy                         0.9907       216
+   macro avg     0.9630    0.9933    0.9770       216
+weighted avg     0.9918    0.9907    0.9910       216
+
+[09:45:39] reload efficientnetb0.keras: acc 0.9907 (orig 0.9907) -> OK
+[09:45:39] # Potato leaf disease - model comparison
+
+Same fixed stratified split for all models (`splits/potato.json`: train 1721 / val 215 / test 216), seed 42. Metrics are on the test split.
+
+| Model | Input | Test acc | Macro F1 | Params | CPU ms/img (batch 1) | Train time | Epochs |
+|---|---|---|---|---|---|---|---|
+| Original CNN (pre-trained weights) * | 256px | 94.44% | 0.9006 | 0.18M | 6.4 | - | - |
+| Original CNN (retrained, our split) | 256px | 98.61% | 0.9725 | 0.18M | 13.7 | 13.8 min | 42 |
+| MobileNetV2 (ImageNet, fine-tuned) | 224px | 98.61% | 0.9664 | 2.26M | 67.4 | 2.7 min | 10 frozen + 8 fine-tune |
+| EfficientNetB0 (ImageNet, fine-tuned) | 224px | 99.07% | 0.9770 | 4.05M | 120.4 | 4.0 min | 10 frozen + 8 fine-tune |
+
+\* Trained by the original notebook on its own batch-level split of the same PlantVillage potato images; its training data very likely overlaps our test split, so this number may be optimistic (not a clean held-out estimate).
+
+Inference latency was measured on a shared CPU (another training job ran concurrently), so treat it as a relative comparison only. Train time is also affected.
+
+## Per-class F1 (test)
+
+| Model | Early_blight | Late_blight | healthy |
+|---|---|---|---|
+| Original CNN (pre-trained weights) | 0.9852 | 0.9362 | 0.7805 |
+| Original CNN (retrained, our split) | 0.9950 | 0.9849 | 0.9375 |
+| MobileNetV2 (ImageNet, fine-tuned) | 1.0000 | 0.9848 | 0.9143 |
+| EfficientNetB0 (ImageNet, fine-tuned) | 1.0000 | 0.9899 | 0.9412 |
+
+## Saved models (reload check)
+
+- `models/potato/original_cnn_retrained.keras`: reloaded test acc 98.61% (matches)
+- `models/potato/mobilenetv2.keras`: reloaded test acc 98.61% (matches)
+- `models/potato/efficientnetb0.keras`: reloaded test acc 99.07% (matches)
+[09:45:39] done
